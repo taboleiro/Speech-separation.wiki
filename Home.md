@@ -7,7 +7,7 @@ Setup
   * run `ssh s212647@login2.hpc.dtu.dk` (with your student number)
   * run `linuxsh`
 * Git clone repo
-* Change wkdir to git folder (`cd as`)
+* Change wkdir to git folder (`cd asteriod`)
 * Create virtual environment
   * run `module load python3/3.9.10`
   * run `python3 -m venv aml`
