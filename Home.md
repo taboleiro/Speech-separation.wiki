@@ -22,7 +22,7 @@ https://gitlab.com/schiotz/jupyter-DTU-databar
 
 Submitting the job
 
-* submit_a.sh runs on gpua100 queue and submit_v.sh runs on gpuv100 (a is faster, but has less nodes available)
+* job.sh runs on gpuv100 (a is faster, but has less nodes available)
 * Edit the .sh file with the command line options you need for the run
 * Submit job to cluster (https://www.hpc.dtu.dk/?page_id=1416)
-* bsub < submit_a.sh
+* bsub < job.sh
