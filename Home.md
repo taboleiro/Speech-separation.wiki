@@ -3,7 +3,7 @@ How to run our training on HPC-cluster:
 
 Setup
 
-*Login to DTU HPC-cluster (https://www.hpc.dtu.dk/?page_id=2501)
+* Login to DTU HPC-cluster (https://www.hpc.dtu.dk/?page_id=2501)
   * run `ssh s212648@login2.hpc.dtu.dk` (with your student number)
   * run `linuxsh`
 * Git clone repo
