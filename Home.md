@@ -2,7 +2,7 @@ Welcome to the Speech-separation wiki!
 
 How to run our training on HPC-cluster:
 
-### Setup for DPRNN
+#### Setup for DPRNN
 
 * Login to DTU HPC-cluster (https://www.hpc.dtu.dk/?page_id=2501)
   * run `ssh s212648@login2.hpc.dtu.dk` (with your student number)
@@ -17,11 +17,11 @@ How to run our training on HPC-cluster:
 * Download data
   * run `get_LiriMixdata.py` (most likely have to log in the first time)
 
-### Jupyter notebook
+#### Jupyter notebook
 
 https://gitlab.com/schiotz/jupyter-DTU-databar
 
-### Submitting the job
+#### Submitting the job
 
 * job.sh runs on gpuv100 (a is faster, but has less nodes available)
 * Edit the .sh file with the command line options you need for the run
