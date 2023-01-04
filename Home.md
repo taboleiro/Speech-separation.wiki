@@ -15,7 +15,7 @@ How to run our training on HPC-cluster:
   * run `source asteroids/bin/activate`
   * run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
 * Download data
-  * run `get_LiriMixdata.py` (most likely have to log in the first time)
+  * run `get_LiriMixdata.py` (most likely have to log in the first time, all the data will be stored in the MiniLibriMix dir)
 
 #### Jupyter notebook
 
