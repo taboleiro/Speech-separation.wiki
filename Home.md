@@ -26,4 +26,4 @@ https://gitlab.com/schiotz/jupyter-DTU-databar
 * job.sh runs on gpuv100 (a is faster, but has less nodes available)
 * Edit the .sh file with the command line options you need for the run
 * Submit job to cluster (https://www.hpc.dtu.dk/?page_id=1416)
-* bsub < job.sh
+  * `bsub < job.sh`
