@@ -11,8 +11,8 @@ Setup
 * Change wkdir to git folder (`cd asteriod`)
 * Create virtual environment
   * run `module load python3/3.9.10`
-  * run `python3 -m venv aml`
-  * run `source aml/bin/activate`
+  * run `python3 -m venv asteroids`
+  * run `source asteroids/bin/activate`
   * run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
 * Download data
   * run dvc pull (most likely have to log in the first time)
